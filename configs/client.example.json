@@ -1,0 +1,19 @@
+{
+  "server_addr": "127.0.0.1:7000",
+  "token": "change-me",
+  "client_id": "devbox",
+  "tls": false,
+  "tls_ca": "",
+  "tls_server_name": "",
+  "tls_insecure_skip_verify": false,
+  "reconnect_min": "1s",
+  "reconnect_max": "30s",
+  "heartbeat": "30s",
+  "tunnels": [
+    {
+      "name": "web",
+      "remote_addr": "127.0.0.1:9000",
+      "local_addr": "127.0.0.1:8080"
+    }
+  ]
+}

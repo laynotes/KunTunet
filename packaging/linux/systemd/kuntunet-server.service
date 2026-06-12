@@ -1,0 +1,13 @@
+[Unit]
+Description=KunTunet Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=-/etc/kuntunet/server.env
+ExecStart=/usr/local/bin/kuntunet-server -control ${KUNTUNET_CONTROL_ADDR} -token ${KUNTUNET_TOKEN}
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
